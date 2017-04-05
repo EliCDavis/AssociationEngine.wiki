@@ -1,3 +1,5 @@
+## https://testpypi.python.org/pypi?name=association-engine
+
 To make the package to be uploaded:
 
 1. Make sure you have wheel and twine installed
